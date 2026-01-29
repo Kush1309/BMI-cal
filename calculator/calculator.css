@@ -1,0 +1,18 @@
+
+h1{
+    text-align: center;
+}
+div{
+    text-align: center;
+}
+body{
+    background-color: grey;
+}
+.box{
+    background-color: aliceblue;
+    justify-content: center;
+    padding: 20px;
+    margin: 100px auto;
+    text-align: center;
+    border-radius: 5px;
+}
